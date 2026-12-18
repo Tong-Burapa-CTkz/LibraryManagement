@@ -1,0 +1,21 @@
+# .NET build files
+bin/
+obj/
+
+# IDE
+.vs/
+.idea/
+
+# Test results
+TestResults/
+coverage/
+
+# Logs
+*.log
+
+# macOS
+.DS_Store
+
+# Local secrets
+appsettings.Development.json
+appsettings.Local.json
