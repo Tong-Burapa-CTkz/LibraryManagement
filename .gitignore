@@ -19,3 +19,7 @@ coverage/
 # Local secrets
 appsettings.Development.json
 appsettings.Local.json
+
+# Application settings
+appsettings.json
+appsettings.*.json
