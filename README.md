@@ -172,17 +172,6 @@ dotnet test LibraryManagementTest
 
 ## API Testing
 
-API endpoints can be tested using Bruno.
-
-Recommended test scenarios:
-- User registration and login.
-- JWT authentication.
-- Role-based authorization.
-- Book CRUD operations.
-- Search and pagination.
-- Borrowing and returning books.
-- Soft-delete and restore operations.
-
 ## Security
 
 - Password hashing handled by ASP.NET Core Identity.
@@ -192,19 +181,3 @@ Recommended test scenarios:
 - Soft-delete support.
 - Audit tracking.
 
-## Project Structure
-
-```text
-LibraryManagement/
-├── LibraryManagementService/
-│   ├── Controllers/
-│   ├── Services/
-│   ├── Repositories/
-│   ├── Models/
-│   ├── DTOs/
-│   ├── Data/
-│   ├── Migrations/
-│   └── Program.cs
-│
-└── LibraryManagementTest/
-```
