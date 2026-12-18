@@ -208,7 +208,3 @@ LibraryManagement/
 │
 └── LibraryManagementTest/
 ```
-
-## Author
-
-Library Management System – Backend
